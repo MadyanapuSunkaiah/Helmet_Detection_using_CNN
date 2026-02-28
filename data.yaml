@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['With Helmet', 'Without Helmet']
+
+roboflow:
+  workspace: amans-workspace-wihlz
+  project: bike-helmet-detection-2vdjo-j4xr4-as3lz
+  version: 1
+  license: Public Domain
+  url: https://app.roboflow.com/amans-workspace-wihlz/bike-helmet-detection-2vdjo-j4xr4-as3lz/1
